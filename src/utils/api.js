@@ -46,9 +46,9 @@ export const mockProducts = [
     reviewCount: 127,
     description: 'Exquisite silk evening gown with hand-embroidered details and a flowing silhouette that exudes elegance.',
     images: [
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Evening+Gown+1',
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Evening+Gown+2',
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Evening+Gown+3'
+      'https://img.freepik.com/premium-photo/fashion-clothes-trendy-luxury-boutique-store_220770-15810.jpg',
+      'https://img.freepik.com/premium-photo/fashion-clothes-trendy-luxury-boutique-store_220770-15810.jpg',
+      'https://img.freepik.com/premium-photo/wellknown-brand-clothing-store-displays-variety_943281-26735.jpg?w=2000'
     ],
     colors: ['Black', 'Navy', 'Burgundy'],
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
@@ -67,8 +67,8 @@ export const mockProducts = [
     reviewCount: 89,
     description: 'Luxurious cashmere blend coat with a tailored fit and classic design that never goes out of style.',
     images: [
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Cashmere+Coat+1',
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Cashmere+Coat+2',
+      'https://img.freepik.com/premium-photo/fashion-clothes-trendy-luxury-boutique-store-ai-generated-illustration_87561-6303.jpg',
+      'https://tse4.mm.bing.net/th/id/OIP.ZwRtXcinKZN9u0MGDcGXZwAAAA?r=0&w=320&h=480&rs=1&pid=ImgDetMain&o=7&rm=3',
       'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Cashmere+Coat+3'
     ],
     colors: ['Camel', 'Charcoal', 'Cream'],
@@ -88,8 +88,8 @@ export const mockProducts = [
     reviewCount: 156,
     description: 'Handcrafted Italian leather handbag with premium hardware and spacious interior for everyday luxury.',
     images: [
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Leather+Handbag+1',
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Leather+Handbag+2',
+      'https://wallpaperaccess.com/full/9106737.jpg',
+      'https://tse4.mm.bing.net/th/id/OIP.ZwRtXcinKZN9u0MGDcGXZwAAAA?r=0&w=320&h=480&rs=1&pid=ImgDetMain&o=7&rm=3',
       'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Leather+Handbag+3'
     ],
     colors: ['Tan', 'Black', 'Burgundy'],
@@ -100,7 +100,7 @@ export const mockProducts = [
   },
   {
     id: '4',
-    name: 'Silk Blouse',
+    name: 'Kurti',
     category: 'Tops',
     brand: 'Elegant Silks',
     price: 299.99,
@@ -109,7 +109,7 @@ export const mockProducts = [
     reviewCount: 203,
     description: 'Elegant silk blouse with a modern cut and versatile design perfect for both professional and casual settings.',
     images: [
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Silk+Blouse+1',
+      'https://i.pinimg.com/originals/b3/75/8d/b3758def027cca53e9cd811dedee440b.jpg',
       'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Silk+Blouse+2',
       'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Silk+Blouse+3'
     ],
@@ -130,7 +130,7 @@ export const mockProducts = [
     reviewCount: 178,
     description: 'Premium wool trousers with a tailored fit and classic design that provides comfort and sophistication.',
     images: [
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Wool+Trousers+1',
+      'https://th.bing.com/th/id/R.09b2c007eafc1743670d5876eacf9e28?rik=HGQq1DCWT68zBg&riu=http%3a%2f%2f3.bp.blogspot.com%2f-161s3Hht93A%2fVcBnDCwA_kI%2fAAAAAAAAQGM%2fUJtnS474WoQ%2fs1600%2fNew-Simple-Dress-Designs-2015-For-Women-7.jpg&ehk=%2fC2quOrf7GcbfP56ZzRW%2bLd2PkWuH07ef622qHocWqQ%3d&risl=&pid=ImgRaw&r=0',
       'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Wool+Trousers+2',
       'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Wool+Trousers+3'
     ],
@@ -151,9 +151,9 @@ export const mockProducts = [
     reviewCount: 92,
     description: 'Elegant freshwater pearl necklace with sterling silver clasp, perfect for adding sophistication to any outfit.',
     images: [
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Diamond+Necklace+1',
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Diamond+Necklace+2',
-      'https://via.placeholder.com/600x800/f3f4f6/9ca3af?text=Diamond+Necklace+3'
+      'https://i.pinimg.com/236x/7a/ca/9c/7aca9c00b7a693fb6e03598e6f3d9c5b.jpg',
+      'https://i.pinimg.com/236x/7a/ca/9c/7aca9c00b7a693fb6e03598e6f3d9c5b.jpg',
+      'https://i.pinimg.com/236x/7a/ca/9c/7aca9c00b7a693fb6e03598e6f3d9c5b.jpg'
     ],
     colors: ['White', 'Pink', 'Lavender'],
     sizes: ['16"', '18"', '20"'],
@@ -164,7 +164,7 @@ export const mockProducts = [
 ]
 
 export const mockCategories = [
-  { id: '1', name: 'Dresses', count: 24, image: 'https://via.placeholder.com/400x300/f3f4f6/9ca3af?text=Dresses' },
+  { id: '1', name: 'Dresses', count: 24, image: 'https://i.pinimg.com/236x/7a/ca/9c/7aca9c00b7a693fb6e03598e6f3d9c5b.jpg' },
   { id: '2', name: 'Outerwear', count: 18, image: 'https://via.placeholder.com/400x300/f3f4f6/9ca3af?text=Outerwear' },
   { id: '3', name: 'Tops', count: 32, image: 'https://via.placeholder.com/400x300/f3f4f6/9ca3af?text=Tops' },
   { id: '4', name: 'Bottoms', count: 28, image: 'https://via.placeholder.com/400x300/f3f4f6/9ca3af?text=Bottoms' },
@@ -185,33 +185,33 @@ export const mockBrands = [
 export const getProducts = async (filters = {}) => {
   // Simulate API delay
   await new Promise(resolve => setTimeout(resolve, 500))
-  
+
   let filteredProducts = [...mockProducts]
-  
+
   if (filters.category) {
-    filteredProducts = filteredProducts.filter(product => 
+    filteredProducts = filteredProducts.filter(product =>
       product.category.toLowerCase() === filters.category.toLowerCase()
     )
   }
-  
+
   if (filters.brand) {
-    filteredProducts = filteredProducts.filter(product => 
+    filteredProducts = filteredProducts.filter(product =>
       product.brand.toLowerCase() === filters.brand.toLowerCase()
     )
   }
-  
+
   if (filters.minPrice) {
-    filteredProducts = filteredProducts.filter(product => 
+    filteredProducts = filteredProducts.filter(product =>
       product.price >= filters.minPrice
     )
   }
-  
+
   if (filters.maxPrice) {
-    filteredProducts = filteredProducts.filter(product => 
+    filteredProducts = filteredProducts.filter(product =>
       product.price <= filters.maxPrice
     )
   }
-  
+
   if (filters.search) {
     const searchTerm = filters.search.toLowerCase()
     filteredProducts = filteredProducts.filter(product =>
@@ -220,7 +220,7 @@ export const getProducts = async (filters = {}) => {
       product.brand.toLowerCase().includes(searchTerm)
     )
   }
-  
+
   return {
     products: filteredProducts,
     total: filteredProducts.length,

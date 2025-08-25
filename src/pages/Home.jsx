@@ -48,25 +48,25 @@ const Home = () => {
   const categoryData = [
     {
       name: 'Dresses',
-      image: 'https://via.placeholder.com/400x300/f3f4f6/9ca3af?text=Dresses',
+      image: 'https://img.freepik.com/premium-photo/women-s-fashion-store-shopping-mall_1112-8093.jpg?w=900',
       count: '24 items',
       path: '/shop?category=Dresses'
     },
     {
       name: 'Outerwear',
-      image: 'https://via.placeholder.com/400x300/f3f4f6/9ca3af?text=Outerwear',
+      image: 'https://i.pinimg.com/736x/11/07/f4/1107f4ece49039e3e30b11c29b88608b.jpg',
       count: '18 items',
       path: '/shop?category=Outerwear'
     },
     {
       name: 'Accessories',
-      image: 'https://via.placeholder.com/400x300/f3f4f6/9ca3af?text=Accessories',
+      image: 'https://tse4.mm.bing.net/th/id/OIP.w12WoCMiDSFT6RvZtg_wtQHaJB?r=0&rs=1&pid=ImgDetMain&o=7&rm=3',
       count: '32 items',
       path: '/shop?category=Accessories'
     },
     {
       name: 'Shoes',
-      image: 'https://via.placeholder.com/400x300/f3f4f6/9ca3af?text=Shoes',
+      image: 'https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?cs=srgb&dl=pexels-terje-sollie-298863.jpg&fm=jpg',
       count: '15 items',
       path: '/shop?category=Shoes'
     }
@@ -88,7 +88,7 @@ const Home = () => {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: 'url(https://via.placeholder.com/1920x1080/f3f4f6/9ca3af?text=Luxury+Fashion+Background)'
+            backgroundImage: 'url(https://img.freepik.com/premium-photo/fashion-clothes-trendy-luxury-boutique-store_220770-15810.jpg)'
           }}
         ></div>
         
@@ -115,11 +115,11 @@ const Home = () => {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
-            <Link to="/shop" className="btn-accent text-lg px-8 py-4">
+            <Link to="/shop" className="btn-accent text-lg px-8 py-2">
               Shop Now
               <ArrowRight className="ml-2 h-5 w-5" />
             </Link>
-            <Link to="/about" className="btn-secondary text-lg px-8 py-4 border-white text-white hover:bg-white hover:text-luxury-900">
+            <Link to="/about" className="btn-secondary text-lg px-8 py-2 border-white text-white hover:bg-white hover:text-luxury-900">
               Learn More
             </Link>
           </motion.div>
@@ -265,7 +265,7 @@ const Home = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="text-center mt-12"
           >
-            <Link to="/shop" className="btn-secondary text-lg px-8 py-4">
+            <Link to="/shop" className="btn-secondary text-lg px-8 py-2 inline-block">
               View All Products
               <ArrowRight className="ml-2 h-5 w-5" />
             </Link>
